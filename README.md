@@ -108,6 +108,6 @@ The script uses Playwright, so the first run may need `npx playwright install ch
 
 ## Author
 
-Subhasish Goswami, Senior Manager, Product. Portfolio: [subhasishgoswami.com](https://subhasishgoswami.com)
+Subhasish Goswami. A personal project, built on my own time. Portfolio: [subhasishgoswami.com](https://subhasishgoswami.com)
 
 A personal prototype. All rules, scores, tiers and rates are illustrative, not any lender's actual credit policy.
